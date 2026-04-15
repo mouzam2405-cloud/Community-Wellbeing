@@ -1,0 +1,132 @@
+/* 
+   CONTAINER 
+*/
+.event-container {
+  max-width: 800px;
+  margin: 80px auto;
+  text-align: center;
+}
+
+/* 
+   BACK BUTTON 
+*/
+#backBtn {
+  position: fixed;
+  top: 70px;
+  left: 15px;
+  padding: 10px 15px;
+  background: #9B89B4;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  z-index: 9999;
+}
+
+/* 
+   CARDS 
+*/
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.activity-card {
+  width: 250px;
+  background: white;
+  border-radius: 12px;
+  padding: 15px;
+  cursor: pointer;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+  background-color: rgb(198, 199, 199);
+}
+
+.activity-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* 
+   READ MORE 
+*/
+.moreText {
+  display: none;
+}
+
+.readMoreBtn {
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* 
+   MODAL 
+*/
+#modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.7);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+#modalContent {
+  position: relative;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  max-width: 700px;
+  width: 90%;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+#modalImg {
+  width: 50%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+#modalTextContainer {
+  width: 50%;
+  text-align: left;
+}
+
+/* 
+   CLOSE BUTTON 
+*/
+#closeModal {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+/* 
+   MOBILE 
+*/
+@media (max-width: 768px) {
+  #modalContent {
+    flex-direction: column;
+  }
+
+  #modalImg, #modalTextContainer {
+    width: 100%;
+  }
+
+  #modalImg {
+    height: 200px;
+  }
+}

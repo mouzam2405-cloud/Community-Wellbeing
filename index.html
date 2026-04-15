@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Community Wellbeing Wellbeing</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div id="progressBar"></div>
+<nav id="mainNav">
+    <div id="menuToggle">☰</div>
+
+  <ul id="nav">
+
+    <!-- REPLACE EACH NAV ITEM HTML LIKE THIS -->
+
+<li class="nav-item" data-target="hero">
+  Home
+  <span class="nav-line"></span>
+</li>
+
+<li class="nav-item" data-target="services">
+  Services
+  <span class="nav-line"></span>
+</li>
+
+<li class="nav-item" data-target="events">
+  Events
+  <span class="nav-line"></span>
+</li>
+
+<li class="nav-item" data-target="breathe">
+  Breathe
+  <span class="nav-line"></span>
+</li>
+
+<li class="nav-item" data-target="donate">
+  Donate
+  <span class="nav-line"></span>
+</li>
+
+<li class="nav-item" data-target="contact">
+  Contact
+  <span class="nav-line"></span>
+</li>
+</ul>
+</nav>
+
+ <!-- REPLACE HERO HTML WITH THIS -->
+
+<section id="hero">
+
+  <div id="heroBg"></div>
+
+  <div id="heroContent">
+
+    <h1 id="typingText"></h1>
+
+    <p>
+      Bringing people together through wellbeing,
+      support, events and opportunities.
+    </p>
+
+    <button onclick="scrollToSection('services')">
+      Explore Services
+    </button>
+
+    <section id="stats" class="reveal">
+  <h2>Our Impact</h2>
+
+  <div class="stats-boxes">
+
+    <div class="stat-box">
+      <h3 class="counter" data-target="500">0</h3>
+      <p>Community Members</p>
+    </div>
+
+    <div class="stat-box">
+      <h3 class="counter" data-target="120">0</h3>
+      <p>Events Hosted</p>
+    </div>
+
+    <div class="stat-box">
+      <h3 class="counter" data-target="2000">0</h3>
+      <p>Donations Raised (£)</p>
+    </div>
+</section>
+
+    <div id="downArrow">⌄</div>
+
+  </div>
+
+</section>
+
+  
+<section id="services" class="reveal">
+  <h2>Services</h2>
+  <div class="card" onclick="openEvent('Services Mental Health Support.html')">Mental Health Support</div>
+  <div class="card" onclick="openEvent('Services Yoga & Pilates.html')">Yoga & Pilates</div>
+  <div class="card" onclick="openEvent(' Services Family Activities.html')">Family Activities</div>
+</section>
+
+<section id="events" class="reveal">
+    
+  <h2>Upcoming Events</h2>
+  <div class="card" onclick="openEvent('YogaEvent.html')">Community Yoga</div>
+  <div class="card" onclick="openEvent('FamilyEvent.html')">Family Festival</div>
+</section>
+
+<section id="breathe" class="reveal">
+  <h2>Take a Moment</h2>
+  <div id="circle"></div>
+  <p id="breathText">Ready?</p>
+  <p id="countdown">0</p>
+  <button id="startBtn">Start</button>
+  <button id="stopBtn">Stop</button>
+</section>
+
+<section id="donate" class="reveal">
+  <h2>Support Our Community</h2>
+  <p>Your donation helps fund wellbeing sessions and family activities.</p>
+
+  <button id="donateBtn">Donate with Bank</button>
+</section>
+
+<section id="contact" class="reveal">
+  <h2>Contact Us</h2>
+  <form id="contactForm">
+    <input type="text" required placeholder="Your Name"><br>
+    <input type="email" required placeholder="Your Email"><br>
+    <textarea required placeholder="Your Message"></textarea><br>
+    <button type="submit">Submit</button>
+  </form>
+  <p id="successMsg"></p>
+</section>
+
+<section id="testimonials" class="reveal">
+  <h2>What Our Community Says</h2>
+
+  <div class="testimonial-slider">
+
+    <div class="testimonial-track">
+
+      <div class="testimonial">
+        <p>"The yoga sessions really helped reduce my stress."</p>
+        <h4>- Sarah</h4>
+      </div>
+
+      <div class="testimonial">
+        <p>"Amazing support and friendly community events!"</p>
+        <h4>- Ahmed</h4>
+      </div>
+
+      <div class="testimonial">
+        <p>"My family loved the activities and workshops."</p>
+        <h4>- Emma</h4>
+      </div>
+
+    </div>
+
+    <button id="testPrev">❮</button>
+    <button id="testNext">❯</button>
+
+  </div>
+</section>
+
+<!-- ADD THIS WHERE YOU WANT FAQ SECTION -->
+
+<section id="faq">
+
+  <h2>Frequently Asked Questions</h2>
+
+  <div class="accordion">
+
+    <div class="accordion-item">
+      <button class="accordion-btn">
+        How do I book an event?
+        <span>+</span>
+      </button>
+
+      <div class="accordion-content">
+        Go to the Upcoming Events section, choose an event,
+        fill the booking form and submit.
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <button class="accordion-btn">
+        Are services free to join?
+        <span>+</span>
+      </button>
+
+      <div class="accordion-content">
+        Many activities are free. Some special events may
+        require advance booking.
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <button class="accordion-btn">
+        How can I donate?
+        <span>+</span>
+      </button>
+
+      <div class="accordion-content">
+        Use the Donate section to contribute securely through
+        your payment link.
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <button class="accordion-btn">
+        Can families join together?
+        <span>+</span>
+      </button>
+
+      <div class="accordion-content">
+        Yes, family activities are designed for parents,
+        children and community participation.
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+<script src="script.js"></script>
+
+<!-- FOOTER -->
+
+<footer id="footer">
+
+  <div class="footer-container">
+
+    <div class="footer-box">
+      <h3>Community Wellbeing Hub</h3>
+      <p>
+        Bringing people together through wellbeing,
+        support, events and opportunities.
+      </p>
+    </div>
+
+    <div class="footer-box">
+      <h4>Quick Links</h4>
+      <ul>
+        <li onclick="scrollToSection('hero')">Home</li>
+        <li onclick="scrollToSection('services')">Services</li>
+        <li onclick="scrollToSection('events')">Events</li>
+        <li onclick="scrollToSection('donate')">Donate</li>
+        <li onclick="scrollToSection('contact')">Contact</li>
+      </ul>
+    </div>
+
+    <div class="footer-box">
+      <h4>Contact</h4>
+      <p>Email: info@communityhub.com</p>
+      <p>Phone: +44 1234 567890</p>
+      <p>Location: London, UK</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2026 Community Wellbeing Hub | All Rights Reserved
+  </div>
+
+</footer>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Community Yoga</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  
+<nav id="mainNav">
+
+  <div id="menuToggle">☰</div>
+
+  <ul id="nav">
+
+    <!-- REPLACE EACH NAV ITEM HTML LIKE THIS -->
+
+<li class="nav-item" data-target="hero">
+  Home
+  <span class="nav-line"></span>
+</li>
+
+<li class="nav-item" data-target="services">
+  Services
+  <span class="nav-line"></span>
+</li>
+
+<li class="nav-item" data-target="events">
+  Events
+  <span class="nav-line"></span>
+</li>
+
+<li class="nav-item" data-target="donate">
+  Donate
+  <span class="nav-line"></span>
+</li>
+
+<li class="nav-item" data-target="contact">
+  Contact
+  <span class="nav-line"></span>
+</li>
+
+  </ul>
+
+</nav>
+  <div class="event-container">
+
+  <img src="./Family Event.png" alt="Community yoga session in a park" class="event-poster">
+
+<h1>Family Festival</h1>
+
+<p><strong>Date:</strong> Friday</p>
+<p><strong>Time:</strong> 22:00 PM</p>
+<p><strong>Location:</strong> Stratford Park</p>
+
+<p>
+Join our relaxing yoga session designed for beginners and all levels.
+Improve flexibility, reduce stress and connect with your community.
+</p>
+
+<button onclick="goBack()">⬅ Back</button>
+
+<script>
+function goBack() {
+  window.history.back();
+}
+</script>
+
+<h2>Book This Event</h2>
+
+<form id="bookingForm">
+  <input type="text" id="userName" placeholder="Your Name" required><br>
+  <input type="email" id="userEmail" placeholder="Your Email" required><br>
+  <input type="number" id="seats" placeholder="Number of Seats" required><br>
+  <input type="date" id="eventDate">
+
+  <p id="dateMsg"></p>
+
+  <button type="submit" id="bookBtn">Book Now</button>
+</form>
+<div id="bookingModal">
+  <div id="bookingModalContent">
+    <span id="closeBookingModal">✖</span>
+    <h2>Booking Confirmed</h2>
+    <p id="bookingPopupMsg"></p>
+  </div>
+</div>
+
+<p id="bookingMsg"></p>
+
+<script src="./FamilyEvent.js"></script>
+</body>
+</html>

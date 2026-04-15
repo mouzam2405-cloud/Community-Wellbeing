@@ -1,0 +1,79 @@
+#readMoreBtn {
+  color: #007BFF;
+  cursor: pointer;
+  font-weight: bold;
+  display: inline-block;
+  margin-top: 10px;
+}
+
+/*
+   EVENT PAGE CONTAINER 
+*/
+.event-container {
+  max-width: 700px;
+  margin: 50px auto;      
+  padding: 25px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.Therapy-container{
+  max-width: 500px;
+  margin: 40px auto;      
+  padding: 20px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.Meditation-container{
+  max-width: 500px;
+  margin: 40px auto;      
+  padding: 20px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.Brain-container{
+  max-width: 500px;
+  margin: 40px auto;      
+  padding: 20px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* 
+   POSTER IMAGE 
+*/
+.event-poster {
+  width: 40%;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+/* 
+   TEXT SPACING 
+*/
+.event-container p {
+  line-height: 1.6;
+}
+
+#backBtn {
+  position: fixed;
+  top: 70px;
+  left: 15px;
+  padding: 10px 15px;
+  background: #9B89B4;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  z-index: 1000;
+}
